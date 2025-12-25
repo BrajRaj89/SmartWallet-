@@ -1,0 +1,1 @@
+javac -cp c:\tomcat11\lib\*;c:\tomcat11\webapps\SmartWallet\WEB-INF\classes;c:\tomcat11\webapps\SmartWallet\WEB-INF\lib\*; *.java
